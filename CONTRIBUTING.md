@@ -1,45 +1,17 @@
 # Contribution Guidelines
 
-## Overview
+## Suggest a feed
 
-Please ensure your pull request adheres to the following guidelines:
+Check the table for duplicates, then open one pull request per feed with these four fields.
 
-* Make sure your submission is not a duplicate.
-* Make an individual pull request for each suggestion.
-* Adhere to the table formatting (namely keep to the alphabetical order by category, name), which makes for easier reading. I've pasted a snippet of the structure to be completed for each record below.
-* The pull request and commit should have a useful title.
+- Blog name
+- Source category (Analyst, Community, Government, Media, or Vendor)
+- Publisher blog URL, scoped to the relevant section where applicable
+- Publisher RSS or Atom URL, or a sitemap URL for that section
 
-Thanks for your suggestions!
+Place new rows in alphabetical order by source category and then blog name, ignoring case.
 
-Structure of entries:
-
-```html
-<table>
-    <tr>
-        <th>Name</th>
-        <th>Type</th>
-        <th>Blog</th>
-        <th>Feed</th>
-    </tr>
-    <tr>
-        <td>Name of the blog</td>
-        <td>Pick one: Analyst, Vendor, Government, Media, Community</td>
-        <td>Link to the blog, inc. category/tag filter if applicable. Use markdown format of existing items</td>
-        <td>Link to the feed, inc. category/tag filter if applicable. Use markdown format of existing items</td>
-    </tr>
-</table>
-```
-
-To contribute I would recommend the following workflow;
-
-1. make a copy of the [GSheet here](https://docs.google.com/spreadsheets/d/11ebsrFeCaoSup9V3n01tGw4h8vmlVhyQz0kn2EVHM-M/edit?usp=sharing)
-2. add your entries
-3. select all entries
-4. data > sort range > advanced
-5. sort column C (a-z), sort column A (a-z)
-6. copy table contents 
-7. [paste into this spreadsheet to HTML convertor, setting output as HTML](https://tableconvert.com/excel-to-html)
-8. add the generated HTML to the README.md file in this repo
+Maintainers add the remaining metadata to the master sheet and update the subscription link when merging an accepted feed.
 
 ## Miscellaneous
 
