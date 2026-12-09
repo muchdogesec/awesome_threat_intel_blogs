@@ -658,12 +658,6 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td><a href='https://app.obstracts.com/feeds/98d67329-7040-5562-b5e6-876377cf6ae2' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
-        <td>Intezer</td>
-        <td>Vendor</td>
-        <td><a href='https://intezer.com/blog/' target='_blank'>View blog</a></td>
-        <td><a href='https://app.obstracts.com/feeds/faed5cec-ed90-5576-9bb3-e8d79ae36f60' target='_blank'>Subscribe to Feed</a></td>
-    </tr>
-    <tr>
         <td>IRONSCALES</td>
         <td>Vendor</td>
         <td><a href='https://ironscales.com/threat-intelligence' target='_blank'>View blog</a></td>
@@ -746,6 +740,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td>Vendor</td>
         <td><a href='https://research.checkpoint.com/' target='_blank'>View blog</a></td>
         <td><a href='https://app.obstracts.com/feeds/458b452f-36f9-5d9d-85c5-a3c4d87801bb' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
+        <td>Intezer Research</td>
+        <td>Vendor</td>
+        <td><a href='https://research.intezer.com/blog/' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/faed5cec-ed90-5576-9bb3-e8d79ae36f60' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
         <td>SecureList by Kaspersky</td>
