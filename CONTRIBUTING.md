@@ -2,16 +2,14 @@
 
 ## Suggest a feed
 
-Check the table for duplicates, then open one pull request per feed with these four fields.
+Check the table for duplicates, then open one pull request per feed. Include these four fields in the pull request description.
 
 - Blog name
 - Source category (Analyst, Community, Government, Media, or Vendor)
 - Publisher blog URL, scoped to the relevant section where applicable
 - Publisher RSS or Atom URL, or a sitemap URL for that section
 
-Place new rows in alphabetical order by source category and then blog name, ignoring case.
-
-Maintainers add the remaining metadata to the master sheet and update the subscription link when merging an accepted feed.
+Maintainers complete the remaining metadata in the [master sheet](https://docs.google.com/spreadsheets/d/11ebsrFeCaoSup9V3n01tGw4h8vmlVhyQz0kn2EVHM-M/edit?gid=0#gid=0) and update the public table when merging an accepted feed. The table is sorted alphabetically by source category, then by blog name, ignoring case for both.
 
 ## Miscellaneous
 
