@@ -1,39 +1,32 @@
 name: Suggest a feed
 description: Propose a public threat intelligence blog for the directory.
-title: "[Feed suggestion] "
 body:
   - type: markdown
     attributes:
-      value: Check the directory for duplicates and submit one issue per feed.
+      value: |
+        Use the blog's name as the issue title. Check the directory for duplicates and submit one issue per feed.
   - type: input
-    id: blog-name
+    id: blog-url
     attributes:
-      label: Blog name
+      label: Publisher blog URL
+      description: Link to the public blog or to the specific section you want to suggest.
+      placeholder: https://example.com/security-blog/
     validations:
       required: true
   - type: dropdown
     id: source-category
     attributes:
       label: Source category
+      description: Choose the category that best describes the publisher. Leave it blank if you're unsure.
       options:
         - Analyst
         - Community
         - Government
         - Media
         - Vendor
-    validations:
-      required: true
-  - type: input
-    id: blog-url
-    attributes:
-      label: Publisher blog URL
-      description: Link to the relevant section of the blog if applicable.
-    validations:
-      required: true
   - type: input
     id: feed-url
     attributes:
       label: Feed or sitemap URL
-      description: Provide the publisher's RSS, Atom, or sitemap URL for that section.
-    validations:
-      required: true
+      description: If you know the RSS, Atom, or sitemap URL for the blog or section, paste it here.
+      placeholder: https://example.com/security-blog/feed.xml
