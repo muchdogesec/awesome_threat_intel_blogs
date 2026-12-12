@@ -1,0 +1,39 @@
+name: Suggest a feed
+description: Propose a public threat intelligence blog for the directory.
+title: "[Feed suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: Check the directory for duplicates and submit one issue per feed.
+  - type: input
+    id: blog-name
+    attributes:
+      label: Blog name
+    validations:
+      required: true
+  - type: dropdown
+    id: source-category
+    attributes:
+      label: Source category
+      options:
+        - Analyst
+        - Community
+        - Government
+        - Media
+        - Vendor
+    validations:
+      required: true
+  - type: input
+    id: blog-url
+    attributes:
+      label: Publisher blog URL
+      description: Link to the relevant section of the blog if applicable.
+    validations:
+      required: true
+  - type: input
+    id: feed-url
+    attributes:
+      label: Feed or sitemap URL
+      description: Provide the publisher's RSS, Atom, or sitemap URL for that section.
+    validations:
+      required: true
