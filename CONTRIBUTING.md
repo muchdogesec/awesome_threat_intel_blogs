@@ -2,7 +2,7 @@
 
 ## Suggest a feed
 
-Check the table for duplicates, then open one pull request per feed. Include these four fields in the pull request description.
+Check the table for duplicates, then [open a feed suggestion issue](https://github.com/muchdogesec/awesome_threat_intel_blogs/issues/new?template=suggest-a-feed.yml). Submit one issue per feed. The form asks for four fields.
 
 - Blog name
 - Source category (Analyst, Community, Government, Media, or Vendor)
