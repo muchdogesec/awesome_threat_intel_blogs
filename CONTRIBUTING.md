@@ -2,12 +2,7 @@
 
 ## Suggest a feed
 
-Check the table for duplicates, then [open a feed suggestion issue](https://github.com/muchdogesec/awesome_threat_intel_blogs/issues/new?template=suggest-a-feed.yml). Submit one issue per feed. The form asks for four fields.
-
-- Blog name
-- Source category (Analyst, Community, Government, Media, or Vendor)
-- Publisher blog URL, scoped to the relevant section where applicable
-- Publisher RSS or Atom URL, or a sitemap URL for that section
+Check the table for duplicates, then [open a feed suggestion issue](https://github.com/muchdogesec/awesome_threat_intel_blogs/issues/new?template=suggest-a-feed.yml). Submit one issue per feed. Use the blog's name as the issue title and link to the blog or relevant section. You can also provide the source category and a link to the RSS feed, Atom feed, or sitemap if you know them.
 
 Maintainers complete the remaining metadata in the [master sheet](https://docs.google.com/spreadsheets/d/11ebsrFeCaoSup9V3n01tGw4h8vmlVhyQz0kn2EVHM-M/edit?gid=0#gid=0) and update the public table when merging an accepted feed. The table is sorted alphabetically by source category, then by blog name, ignoring case for both.
 
