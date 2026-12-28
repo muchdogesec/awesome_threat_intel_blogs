@@ -376,6 +376,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td><a href='https://app.obstracts.com/feeds/3e9addeb-6d59-5d0a-8893-5aa91c8a0809' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
+        <td>Lynx Tech Blog</td>
+        <td>Community</td>
+        <td><a href='https://blog.lynxflow.co/en/' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/80000a54-d699-5a06-80fb-732da2528bcf' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
         <td>Malware Must Die</td>
         <td>Community</td>
         <td><a href='https://blog.malwaremustdie.org/' target='_blank'>View blog</a></td>
