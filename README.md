@@ -1336,6 +1336,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td><a href='https://app.obstracts.com/feeds/9f9267fd-0707-5078-b951-6540ac6dc523' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
+        <td>LogTriage Research</td>
+        <td>Vendor</td>
+        <td><a href='https://logtriage.app/reports/' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/29dd9f35-d811-5f80-91e7-230ecdaec4a6' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
         <td>Magnet Forensics Blog</td>
         <td>Vendor</td>
         <td><a href='https://www.magnetforensics.com/blogs/' target='_blank'>View blog</a></td>
