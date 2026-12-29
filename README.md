@@ -526,6 +526,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td><a href='https://app.obstracts.com/feeds/ff1127a3-ac53-5db0-bebd-dfffc2b2d641' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
+        <td>All Cyber News</td>
+        <td>Media</td>
+        <td><a href='https://allcybernews.com/articles/' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/9f8db4d6-da13-5381-9408-e2ffc1f64f12' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
         <td>Ars Technica Security (category)</td>
         <td>Media</td>
         <td><a href='https://arstechnica.com/security/' target='_blank'>View blog</a></td>
@@ -1456,6 +1462,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td><a href='https://app.obstracts.com/feeds/17fcf1ea-ae59-5fc3-8d6e-a08aa53fb4d8' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
+        <td>OpenBait Blog</td>
+        <td>Vendor</td>
+        <td><a href='https://openbait.com/blog' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/ff97415a-f6e5-529c-8e69-c0e1d9bca546' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
         <td>OpenSourceMalware Blog</td>
         <td>Vendor</td>
         <td><a href='https://opensourcemalware.com/blog/' target='_blank'>View blog</a></td>
@@ -1718,6 +1730,12 @@ Feel free to [contribute](CONTRIBUTING.md).
         <td>Vendor</td>
         <td><a href='https://socradar.io/blog/' target='_blank'>View blog</a></td>
         <td><a href='https://app.obstracts.com/feeds/cb7f84f5-f21b-54ab-855e-579d8f3f3d40' target='_blank'>Subscribe to Feed</a></td>
+    </tr>
+    <tr>
+        <td>SOLAS Intel 24-Hour Briefing</td>
+        <td>Vendor</td>
+        <td><a href='https://solasintel.com/blog/' target='_blank'>View blog</a></td>
+        <td><a href='https://app.obstracts.com/feeds/55a6f2b4-332f-5985-b925-3f5495d68fd2' target='_blank'>Subscribe to Feed</a></td>
     </tr>
     <tr>
         <td>SonicWall Capture Labs</td>
